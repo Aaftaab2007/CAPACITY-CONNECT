@@ -1,0 +1,39 @@
+# Local database credentials (use application.properties.example as a template)
+backend/src/main/resources/application.properties
+
+# Backend build & IDE files
+backend/target/
+backend/.settings/
+backend/.classpath
+backend/.project
+
+# Frontend dependencies & build output
+node_modules/
+dist/
+dist-ssr/
+*.local
+
+# Environment files
+.env
+.env.*
+!.env.example
+
+# Logs
+logs/
+*.log
+npm-debug.log*
+yarn-debug.log*
+yarn-error.log*
+pnpm-debug.log*
+
+# Editor & OS files
+.vscode/*
+!.vscode/extensions.json
+.idea/
+.DS_Store
+Thumbs.db
+*.suo
+*.ntvs*
+*.njsproj
+*.sln
+*.sw?

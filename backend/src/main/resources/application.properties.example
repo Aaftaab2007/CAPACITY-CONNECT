@@ -1,0 +1,26 @@
+# Server Configuration
+server.port=8080
+server.servlet.context-path=/
+
+# ==============================================================================
+# MySQL Database Configuration (MySQL Workbench Compatible)
+# ==============================================================================
+# Copy this file to application.properties and update your MySQL port, username,
+# and password below.
+# Default connection string creates database automatically if it doesn't exist.
+spring.datasource.url=jdbc:mysql://localhost:3306/capacityconnect_db?createDatabaseIfNotExist=true&useSSL=false&allowPublicKeyRetrieval=true&serverTimezone=UTC
+spring.datasource.username=root
+spring.datasource.password=YOUR_MYSQL_PASSWORD
+spring.datasource.driver-class-name=com.mysql.cj.jdbc.Driver
+
+# JPA & Hibernate Dialect Settings for MySQL Database
+spring.jpa.database-platform=org.hibernate.dialect.MySQLDialect
+spring.jpa.hibernate.ddl-auto=update
+spring.jpa.show-sql=true
+spring.jpa.properties.hibernate.format_sql=true
+
+# Spring Data SQL Initialization
+spring.sql.init.mode=never
+
+# Jackson JSON Formatting
+spring.jackson.serialization.indent_output=true
